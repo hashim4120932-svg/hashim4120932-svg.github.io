@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.hashim.adhkar.ruqyah.twa",
+        "sha256_cert_fingerprints": ["A5:D6:C8:9E:10:68:6A:A7:71:27:27:51:C0:D4:2A:0B:E7:65:B2:4D:4F:30:C2:3B:5E:35:C9:BE:40:00:0B:7E"]
+      }
+    }]
